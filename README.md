@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Cloud Infrastructure (OCI) FastConnect](https://oracle.com)**  
-
-  Dedicated, private network connectivity service providing predictable low-latency, high-bandwidth connections (up to 400 Gbps) between on-premises datacenters and Oracle Cloud without traversing the public internet.
-
-
-
-- **[AWS Direct Connect](https://amazon.com)**  
-
-  Cloud service establishing dedicated private fiber connections from on-premises networks or colocation cages directly into AWS VPCs and Transit Gateways with consistent network performance.
-
-
-
-- **[Microsoft Azure ExpressRoute](https://microsoft.com)**  
-
-  Private connectivity service extending on-premises networks into the Microsoft Cloud over private connections facilitated by connectivity providers with built-in Layer 3 BGP redundancy.
-
-
-
-- **[Google Cloud Interconnect (Dedicated & Partner)](https://google.com)**  
-
-  Enterprise-grade private connectivity linking external networks directly to Google's global edge network via Dedicated Interconnect (10G/100G circuits) or Partner Interconnect.
-
-
-
-- **[Megaport](https://megaport.com)**  
-
-  Network-as-a-Service (NaaS) platform enabling on-demand, software-defined private interconnections and virtual cloud routers (MCR) across AWS, Azure, Google Cloud, Oracle, and global datacenters.
-
-
-
-- **[Equinix Fabric](https://equinix.com)**  
-
-  Software-defined interconnection service allowing enterprises to dynamically connect physical colocation infrastructure and network edge devices directly to cloud providers worldwide.
-
-
-
-- **[PacketFabric](https://packetfabric.com)**  
-
-  Cloud-scale Network-as-a-Service (NaaS) backbone offering instant API-driven provisioning of point-to-point circuits, hybrid cloud connectivity, and multi-cloud routing.
-
-
-
-- **[Cloudflare Magic Transit & Magic WAN](https://cloudflare.com)**  
-
-  Global Anycast network service delivering BGP-based IP transit, private WAN routing, and inline L3/L4 DDoS mitigation across corporate offices, datacenters, and cloud VPCs.
-
-
-
-- **[Cato Networks (Cato SASE Cloud)](https://catonetworks.com)**  
-
-  Converged global SD-WAN and network security service connecting branch offices, mobile users, and cloud datacenters over a SLA-backed private global backbone.
-
-
-
-- **[Aryaka Unified SASE as a Service](https://aryaka.com)**  
-
-  Managed global SD-WAN service built on a dedicated Layer 2/Layer 3 private core network with built-in WAN optimization and deterministic multi-cloud application performance.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Direct Connect](https://amazon.com)** | Cloud service establishing dedicated private fiber connections from on-premises networks or colocation cages directly into AWS VPCs and Transit Gateways with consistent network performance. | $0.30/hr (~$219/mo) for 1 Gbps dedicated port; $2.25/hr for 10 Gbps | No free tier; hourly port billing starts immediately upon provisioning (inbound data transfer is $0/GB). | Amazon: ~$638B+ annual revenue |
+| **[Google Cloud Interconnect (Dedicated & Partner)](https://google.com)** | Enterprise-grade private connectivity linking external networks directly to Google's global edge network via Dedicated Interconnect (10G/100G circuits) or Partner Interconnect. | $2.328/hr (~$1,700/mo) for 10 Gbps circuit + $0.10/hr per VLAN attachment | No Always Free tier; new GCP accounts get $300 in free trial credits valid for 90 days (inbound data is $0/GB). | Alphabet (Google): ~$350B+ annual revenue |
+| **[Microsoft Azure ExpressRoute](https://microsoft.com)** | Private connectivity service extending on-premises networks into the Microsoft Cloud over private connections facilitated by connectivity providers with built-in Layer 3 BGP redundancy. | $0/mo base port fee (Local SKU, metered egress); Standard SKU starts ~$50–$300/mo + Gateway (~$50+/mo) | No permanent free tier; Azure Free Account offers $200 credit for 30 days (excludes production ExpressRoute circuits). | Microsoft: ~$245B+ annual revenue |
+| **[Oracle Cloud Infrastructure (OCI) FastConnect](https://oracle.com)** | Dedicated, private network connectivity service providing predictable low-latency, high-bandwidth connections (up to 400 Gbps) between on-premises datacenters and Oracle Cloud without traversing the public internet. | $0.2125/hr (~$155/mo) for 1 Gbps port; $1.275/hr (~$930/mo) for 10 Gbps port | Not included in OCI Always Free tier (requires Pay-As-You-Go or Annual Universal Credits; OCI Site-to-Site VPN is free). | Oracle: ~$53B+ annual revenue |
+| **[Equinix Fabric](https://equinix.com)** | Software-defined interconnection service allowing enterprises to dynamically connect physical colocation infrastructure and network edge devices directly to cloud providers worldwide. | ~$100s–$1,000s/mo depending on IBX metro, port size (1G–100G, 12-mo min), and Virtual Connection bandwidth (50 Mbps+) | 60-day free trial for Fabric Cloud Router Standard (via AWS Marketplace) bundling two 200 Mbps virtual connections. | Equinix: ~$10.06B TTM revenue (2026) |
+| **[Cloudflare Magic Transit & Magic WAN](https://cloudflare.com)** | Global Anycast network service delivering BGP-based IP transit, private WAN routing, and inline L3/L4 DDoS mitigation across corporate offices, datacenters, and cloud VPCs. | ~$5,000+/mo (annual enterprise contract; varies by traffic volume, sites, and Cloudflare One seats) | No free tier or self-serve trial; requires enterprise sales engagement for PoC evaluation. | Cloudflare: ~$2.73B TTM revenue (2026) |
+| **[Cato Networks (Cato SASE Cloud)](https://catonetworks.com)** | Converged global SD-WAN and network security service connecting branch offices, mobile users, and cloud datacenters over a SLA-backed private global backbone. | Annual/multi-year enterprise subscription priced per-user, per-socket, and bandwidth tier | No self-serve free tier; structured Proof of Concept (PoC) trials available via sales/partners with evaluation user licenses & vSockets. | Cato Networks: $415M+ ARR (2026) / $4.8B valuation |
+| **[Megaport](https://megaport.com)** | Network-as-a-Service (NaaS) platform enabling on-demand, software-defined private interconnections and virtual cloud routers (MCR) across AWS, Azure, Google Cloud, Oracle, and global datacenters. | ~$615/mo for entry-level data center to cloud connectivity ($100/mo per 10-IPsec tunnel pack) | No permanent free tier; 30-day no-cost trial available via AWS Marketplace for Megaport Cloud Router (MCR) & VXCs. | Megaport: ~$210M USD annual revenue (FY26) |
+| **[Aryaka Unified SASE as a Service](https://aryaka.com)** | Managed global SD-WAN service built on a dedicated Layer 2/Layer 3 private core network with built-in WAN optimization and deterministic multi-cloud application performance. | Under $150/site/month for entry-level SME/lean site configurations | No self-serve free trial (requires ANAP/PoP provisioning); guided demos & custom PoCs available via sales. | Aryaka: ~$90M annual revenue (FY26) / $84M acquisition valuation |
+| **[PacketFabric](https://packetfabric.com)** | Cloud-scale Network-as-a-Service (NaaS) backbone offering instant API-driven provisioning of point-to-point circuits, hybrid cloud connectivity, and multi-cloud routing. | ~$100/mo for hosted hybrid cloud connections; 1 Gbps Ethernet ports start at $325/mo (month-to-month) | No free trial for live circuits/ports; free portal account provides access to network map & pricing calculator. | PacketFabric: ~$17M–$35M est. annual revenue ($110M funding) |
 
 
 
