@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Dedicated Cloud Networking Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="82%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.2" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#020617" flood-opacity="0.9" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowLeft)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowRight)" />
+
+  <!-- Animated Background Network Topology -->
+  <g opacity="0.55">
+    <!-- Connection Paths -->
+    <path d="M 80 240 Q 320 120 600 220 T 1120 100" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 100 90 Q 420 260 760 90 T 1100 240" fill="none" stroke="url(#lineGrad)" stroke-width="1.8" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3.2s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Animated Packet Pulses -->
+    <circle r="4" fill="#38BDF8">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M 80 240 Q 320 120 600 220 T 1120 100" />
+    </circle>
+    <circle r="3.5" fill="#34D399">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M 100 90 Q 420 260 760 90 T 1100 240" />
+    </circle>
+
+    <!-- Network Nodes -->
+    <circle cx="80" cy="240" r="6" fill="#38BDF8" opacity="0.8">
+      <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1120" cy="100" r="6" fill="#34D399" opacity="0.8">
+      <animate attributeName="r" values="5;8;5" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="100" cy="90" r="5" fill="#818CF8" opacity="0.8" />
+    <circle cx="1100" cy="240" r="5" fill="#38BDF8" opacity="0.8" />
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g filter="url(#textShadow)">
+    <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Dedicated Cloud Networking
+    </text>
+    <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#94A3B8">
+      Dedicated Cloud Interconnects • Private BGP Peering • SD-WAN • Encrypted Mesh Backbones
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(600, 232)" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+      <rect x="-335" y="-16" width="150" height="32" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+      <text x="-260" y="5" fill="#E2E8F0">Cloud Interconnect</text>
+
+      <rect x="-165" y="-16" width="140" height="32" rx="16" fill="#1E293B" stroke="#818CF8" stroke-width="1" />
+      <text x="-95" y="5" fill="#E2E8F0">BGP &amp; eBPF/DPDK</text>
+
+      <rect x="-5" y="-16" width="155" height="32" rx="16" fill="#1E293B" stroke="#34D399" stroke-width="1" />
+      <text x="72" y="5" fill="#E2E8F0">WireGuard Mesh</text>
+
+      <rect x="170" y="-16" width="155" height="32" rx="16" fill="#1E293B" stroke="#F472B6" stroke-width="1" />
+      <text x="247" y="5" fill="#E2E8F0">SaaS &amp; Open Source</text>
+    </g>
+  </g>
+</svg>
